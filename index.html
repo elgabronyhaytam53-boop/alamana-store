@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self';" />
+  <title>الأمانة لتجارة وتوزيع الأدوات المنزلية — الحامول وبيلا</title>
+  <meta name="description" content="الأمانة لتجارة وتوزيع الأدوات المنزلية (جملة وقطاعي) في الحامول وبيلا - كفر الشيخ: أطقم طهي جرانيت وبورسلين، أدوات قهوة وتقديم، منظمات مطبخ، ديكور وإضاءة، وباقات تجهيز العرائس بضمان حقيقي وتوصيل لجميع المحافظات." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none'%3E%3Crect x='2' y='2' width='36' height='36' rx='8' fill='%23faf7f2' stroke='%23a45a40' stroke-width='2.4'/%3E%3Cpath d='M10 21.5 20 12.5l10 9' stroke='%23a45a40' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M13.5 20v9.5h13V20' stroke='%23a45a40' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- شريط الإعلان العلوي -->
+  <div class="announcement-bar" role="region" aria-label="إعلانات المعرض">
+    <div class="container announcement-inner">
+      <span>شحن مجاني للطلبات فوق <strong>1,500 ج.م</strong> داخل كفر الشيخ ومحافظات الدلتا</span>
+      <span class="dot" aria-hidden="true">•</span>
+      <span>معاينة كاملة قبل الاستلام ودفع عند التوصيل</span>
+      <span class="dot" aria-hidden="true">•</span>
+      <span>خصم إضافي 10% بكود <strong>AMANA10</strong></span>
+    </div>
+  </div>
+
+  <!-- الترويسة -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <div style="display:flex;align-items:center;gap:0.5rem;">
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuOpen" aria-label="فتح القائمة" aria-controls="mobileNav" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+
+        <a href="#top" class="brand" aria-label="الأمانة لتجارة وتوزيع الأدوات المنزلية - الصفحة الرئيسية">
+          <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="36" height="36" rx="8" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M10 21.5 20 12.5l10 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M13.5 20v9.5h13V20" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M17.5 29.5v-5a2.5 2.5 0 0 1 5 0v5" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">الأمانة</span>
+            <span class="brand-sub">لتجارة وتوزيع الأدوات المنزلية</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#categories" class="nav-link">الأقسام</a>
+        <a href="#catalog" class="nav-link active" data-filter-link="all">المعرض</a>
+        <a href="#catalog" class="nav-link" data-filter-link="cookware">أطقم الطهي</a>
+        <a href="#catalog" class="nav-link" data-filter-link="dinnerware">السفرة</a>
+        <a href="#bridal" class="nav-link">تجهيز العرائس</a>
+        <a href="#branches" class="nav-link">فروعنا</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggleBtn" aria-label="بحث في المنتجات" aria-expanded="false" aria-controls="searchPanel">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+
+        <button class="icon-btn" id="wishlistOpenBtn" aria-label="المفضلة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.7-9.4-9.2C1.2 7.8 3.6 4.5 7.2 4.5c2 0 3.7 1 4.8 2.6 1.1-1.6 2.8-2.6 4.8-2.6 3.6 0 6 3.3 4.6 6.8-1.9 4.5-9.4 9.2-9.4 9.2Z"/></svg>
+          <span class="badge-count" id="wishlistBadge" data-count="0">0</span>
+        </button>
+
+        <button class="icon-btn" id="cartOpenBtn" aria-label="سلة التسوق">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h14l-1.2 12a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="badge-count" id="cartBadge" data-count="0">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- شريط البحث المنسدل -->
+    <div class="search-bar-panel" id="searchPanel" aria-hidden="true">
+      <div class="container search-bar-inner">
+        <div class="search-input-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="searchInput" maxlength="100" placeholder="ابحث عن طقم جرانيت، بورسلين، غلاية، برطمانات، أبجورة..." aria-label="ابحث عن منتج" />
+        </div>
+        <button class="btn btn-dark btn-sm" id="searchSubmitBtn">بحث</button>
+        <button class="icon-btn" id="searchCloseBtn" aria-label="إغلاق البحث">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- البانر الرئيسي -->
+    <section class="hero" aria-label="واجهة المعرض الرئيسية">
+      <div class="hero-media">
+        <img src="assets/hero-showroom.jpg" alt="صالة عرض الأمانة لتجارة وتوزيع الأدوات المنزلية ومستلزمات المطبخ العصرية بإضاءة طبيعية دافئة" />
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <span class="hero-eyebrow">جملة وقطاعي — جودة تعيش معك لسنوات</span>
+          <h1>تفاصيل هادئة تمنح مطبخك وسفرتك دفئًا وأناقة</h1>
+          <p>
+            نوفر لك في <strong>الأمانة لتجارة وتوزيع الأدوات المنزلية</strong> تشكيلة متكاملة من أطقم الطهي الصحية، وأواني البورسلين،
+            ومستلزمات القهوة والتقديم والتنظيم — متاحة للتوريد بالجملة والتوزيع للمحلات والبيع المباشر بضمان حقيقي.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#catalog" class="btn btn-primary">
+              تصفّح المعرض
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+            </a>
+            <a href="#bridal" class="btn btn-ghost-light">عروض تجهيز العرائس</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- شريط المميزات -->
+    <section class="trust-strip" aria-label="مميزات التعامل مع الأمانة">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/></svg>
+          </span>
+          <div>
+            <strong>توصيل لجميع المحافظات</strong>
+            <span>تغليف محكم يحمي الزجاج والبورسلين</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7v6c0 5 3.5 7.5 8 8 4.5-.5 8-3 8-8V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <div>
+            <strong>معاينة قبل الاستلام</strong>
+            <span>تأكد من الخامة والمقاس قبل الدفع</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+          </span>
+          <div>
+            <strong>استبدال خلال 14 يومًا</strong>
+            <span>سياسة مرنة وواضحة بدون تعقيد</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/></svg>
+          </span>
+          <div>
+            <strong>فرعان في خدمتك</strong>
+            <span>الحامول • بيلا (كفر الشيخ)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- أقسام المعرض -->
+    <section class="section" id="categories" aria-labelledby="categoriesHeading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">أقسامنا</span>
+            <h2 id="categoriesHeading">تسوّق حسب احتياج بيتك</h2>
+          </div>
+          <p class="section-desc">اختر القسم المناسب لتصفية المنتجات مباشرة والوصول السريع لكل ما تحتاجه لمطبخك أو سفرتك.</p>
+        </div>
+
+        <div class="categories-grid" id="categoriesGrid">
+          <!-- تُولَّد ديناميكيًا من app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- كتالوج المنتجات -->
+    <section class="section section-alt" id="catalog" aria-labelledby="catalogHeading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">الكتالوج الكامل</span>
+            <h2 id="catalogHeading">مختارات الأمانة</h2>
+          </div>
+          <p class="section-desc" id="resultsCount">عرض 12 منتجًا متوفرًا للشحن الفوري أو الاستلام من الفروع.</p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="filter-tabs" role="tablist" aria-label="تصفية المنتجات حسب القسم" id="filterTabs">
+            <button class="filter-tab active" data-category="all" role="tab" aria-selected="true">الكل</button>
+            <button class="filter-tab" data-category="cookware" role="tab" aria-selected="false">أطقم الطهي</button>
+            <button class="filter-tab" data-category="dinnerware" role="tab" aria-selected="false">السفرة والتقديم</button>
+            <button class="filter-tab" data-category="coffee" role="tab" aria-selected="false">القهوة والشاي</button>
+            <button class="filter-tab" data-category="organizers" role="tab" aria-selected="false">التنظيم والتخزين</button>
+            <button class="filter-tab" data-category="appliances" role="tab" aria-selected="false">الأجهزة الصغيرة</button>
+            <button class="filter-tab" data-category="decor" role="tab" aria-selected="false">الديكور والإضاءة</button>
+          </div>
+
+          <div class="sort-controls">
+            <label class="sale-toggle">
+              <input type="checkbox" id="saleOnlyToggle" />
+              <span>العروض فقط</span>
+            </label>
+            <select class="sort-select" id="sortSelect" aria-label="ترتيب المنتجات">
+              <option value="featured">الأكثر مبيعًا</option>
+              <option value="price-asc">السعر: من الأقل للأعلى</option>
+              <option value="price-desc">السعر: من الأعلى للأقل</option>
+              <option value="rating">الأعلى تقييمًا</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="active-search-note" id="activeSearchNote" role="status">
+          <span id="activeSearchText"></span>
+          <button class="clear-search-btn" id="clearSearchBtn">إلغاء البحث</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <!-- تُولَّد البطاقات ديناميكيًا من app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- باقة تجهيز العرائس -->
+    <section class="section bridal-section" id="bridal" aria-labelledby="bridalHeading">
+      <div class="container bridal-grid">
+        <div class="bridal-media">
+          <img src="assets/bridal-editorial.jpg" alt="تشكيلة متكاملة من أطقم الطهي والسفرة والضيافة ضمن باقة تجهيز العرائس من الأمانة" />
+        </div>
+        <div class="bridal-content">
+          <span class="section-kicker">باقة جاهزة ومتناسقة</span>
+          <h2 id="bridalHeading">باقة تجهيز العرائس الأساسية</h2>
+          <p>
+            وفّر وقت المقارنة والبحث — جمعنا لك أهم الأساسيات اليومية بتناغم لوني واحد (كريمي، خشبي دافئ، وطيني هادئ)
+            مع إمكانية تعديل أي قطعة أو استبدال الألوان قبل التغليف.
+          </p>
+          <ul class="bridal-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>
+              طقم طهي جرانيت مطفي 8 قطع بمقابض خشب زان طبيعي
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>
+              طقم سفرة بورسلين منقّط 24 قطعة (يكفي 6 أفراد) + طقم معالق ذهبي مطفي
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>
+              طقم برطمانات تخزين زجاج بوروسيليكات بأغطية خيزران محكمة (6 قطع)
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>
+              غلاية كهربائية ستانلس مطفي + دلة ضيافة نحاسية مطروقة
+            </li>
+          </ul>
+
+          <div class="bridal-pricing">
+            <span class="bridal-price-now">12,450 ج.م</span>
+            <span class="bridal-price-old">14,900 ج.م</span>
+            <span class="bridal-save">وفّر 2,450 ج.م</span>
+          </div>
+
+          <div class="bridal-actions">
+            <button class="btn btn-primary" id="addBridalBundleBtn">
+              أضف الباقة للسلة
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h14l-1.2 12a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+            </button>
+            <a href="https://wa.me/201000000000?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AA%D8%AE%D8%B5%D9%8A%D8%B5%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%AA%D8%AC%D9%87%D9%8A%D8%B2%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D8%A6%D8%B3" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-light">
+              تخصيص الباقة عبر واتساب
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- الفروع والتواصل -->
+    <section class="section" id="branches" aria-labelledby="branchesHeading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">زورنا في المعرض</span>
+            <h2 id="branchesHeading">فروعنا وساعات العمل</h2>
+          </div>
+          <p class="section-desc">يسعدنا استقبالكم يوميًا لمعاينة الخامات عن قرب وتجربة تنسيق الألوان بأنفسكم.</p>
+        </div>
+
+        <div class="branches-grid">
+          <article class="branch-card">
+            <div class="branch-city">الفرع الأول — كفر الشيخ</div>
+            <h3>فرع الحامول</h3>
+            <div class="branch-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>الحامول، شارع المركز، بجوار بنك مصر</span>
+            </div>
+            <div class="branch-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span>يوميًا من 10:00 ص حتى 10:30 م</span>
+            </div>
+            <div class="branch-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+              <span dir="ltr">010 0000 0000</span>
+            </div>
+          </article>
+
+          <article class="branch-card">
+            <div class="branch-city">الفرع الثاني — كفر الشيخ</div>
+            <h3>فرع بيلا</h3>
+            <div class="branch-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>بيلا، شارع المحكمة، بجوار المحكمة</span>
+            </div>
+            <div class="branch-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span>يوميًا من 10:00 ص حتى 10:30 م</span>
+            </div>
+            <div class="branch-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+              <span dir="ltr">010 0000 0000</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="contact-panel" id="contact">
+          <div class="contact-story">
+            <div>
+              <span class="section-kicker">نساعدك في الاختيار</span>
+              <h3>هل لديك سؤال عن مقاس أو خامة أو طلب جملة؟</h3>
+              <p>اترك بياناتك وسيتواصل معك فريق المبيعات خلال ساعات العمل الرسمية للرد على كل استفساراتك أو تجهيز عرض سعر مخصص.</p>
+            </div>
+            <div class="contact-image">
+              <img src="assets/story-utensils.jpg" alt="أدوات مطبخ خشبية وخزفية معروضة بعناية داخل معرض الأمانة" />
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">الاسم الكامل</label>
+                <input type="text" id="contactName" maxlength="80" required placeholder="مثال: سارة محمود" />
+              </div>
+              <div class="form-group">
+                <label for="contactPhone">رقم الهاتف / واتساب</label>
+                <input type="tel" id="contactPhone" maxlength="20" required placeholder="01X XXXX XXXX" dir="ltr" style="text-align:right;" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactTopic">نوع الاستفسار</label>
+              <select id="contactTopic">
+                <option value="product">استفسار عن منتج أو توفره</option>
+                <option value="distribution">التوزيع وتعاقدات التجار</option>
+                <option value="bridal">تخصيص باقة تجهيز العرائس</option>
+                <option value="wholesale">طلبات المطاعم أو الفنادق أو الجملة</option>
+                <option value="support">متابعة طلب أو استبدال</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">رسالتك</label>
+              <textarea id="contactMessage" maxlength="1000" required placeholder="اكتب تفاصيل استفسارك أو اسم القطعة المطلوبة..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-dark">إرسال الرسالة</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- التذييل -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true" style="color:#d99b82;">
+              <rect x="2" y="2" width="36" height="36" rx="8" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M10 21.5 20 12.5l10 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M13.5 20v9.5h13V20" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M17.5 29.5v-5a2.5 2.5 0 0 1 5 0v5" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">الأمانة</span>
+              <span class="brand-sub">لتجارة وتوزيع الأدوات المنزلية</span>
+            </span>
+          </a>
+          <p>وجهتك الأولى لتجارة وتوزيع الأدوات المنزلية بالجملة والقطاعي في الحامول وبيلا وكافة مراكز كفر الشيخ والمحافظات.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>الأقسام</h4>
+          <ul>
+            <li><a href="#catalog" data-filter-link="cookware">أطقم الطهي</a></li>
+            <li><a href="#catalog" data-filter-link="dinnerware">السفرة والبورسلين</a></li>
+            <li><a href="#catalog" data-filter-link="coffee">أدوات القهوة والشاي</a></li>
+            <li><a href="#catalog" data-filter-link="organizers">التنظيم والتخزين</a></li>
+            <li><a href="#catalog" data-filter-link="decor">الديكور والإضاءة</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات تهمك</h4>
+          <ul>
+            <li><a href="#bridal">باقة تجهيز العرائس</a></li>
+            <li><a href="#branches">الفروع ومواعيد العمل</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+            <li><a href="#catalog" id="footerSaleLink">العروض الحالية</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>اشترك ليصلك كل جديد</h4>
+          <p style="font-size:0.87rem;color:var(--dark-muted);">تشكيلات جديدة وعروض موسمية تُرسل مرة واحدة شهريًا بدون إزعاج.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" maxlength="120" placeholder="بريدك الإلكتروني" required aria-label="البريد الإلكتروني للنشرة البريدية" />
+            <button type="submit" class="btn btn-primary btn-sm">اشتراك</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 الأمانة لتجارة وتوزيع الأدوات المنزلية. جميع الحقوق محفوظة.</span>
+        <span>الحامول وبيلا — محافظة كفر الشيخ (أرقام الهواتف نماذج قابلة للتحديث).</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- خلفية معتمة للأدراج والنوافذ -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- قائمة الجوال الجانبية -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="قائمة الجوال">
+    <div class="mobile-nav-head">
+      <strong style="font-family:var(--font-display);font-size:1.35rem;">الأمانة</strong>
+      <button class="icon-btn" id="mobileMenuClose" aria-label="إغلاق القائمة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <a href="#categories">الأقسام</a>
+    <a href="#catalog" data-filter-link="all">المعرض بالكامل</a>
+    <a href="#catalog" data-filter-link="cookware">أطقم الطهي</a>
+    <a href="#catalog" data-filter-link="dinnerware">السفرة والتقديم</a>
+    <a href="#catalog" data-filter-link="coffee">القهوة والشاي</a>
+    <a href="#catalog" data-filter-link="organizers">التنظيم والتخزين</a>
+    <a href="#bridal">باقة تجهيز العرائس</a>
+    <a href="#branches">فروعنا والتواصل</a>
+  </nav>
+
+  <!-- درج سلة التسوق -->
+  <aside class="drawer" id="cartDrawer" aria-label="سلة التسوق" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>سلة التسوق (<span id="cartHeaderCount">0</span>)</h3>
+      <button class="icon-btn" id="cartCloseBtn" aria-label="إغلاق السلة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="drawer-shipping-bar" id="shippingBar">
+      <span id="shippingText">أضف منتجات بقيمة 1,500 ج.م للشحن المجاني.</span>
+      <div class="shipping-progress"><div class="shipping-progress-fill" id="shippingFill" style="width:0%"></div></div>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-footer" id="cartFooter">
+      <form class="promo-row" id="promoForm">
+        <input type="text" id="promoInput" maxlength="24" placeholder="كود الخصم (مثال: AMANA10)" aria-label="كود الخصم" />
+        <button type="submit" class="btn btn-outline btn-sm">تطبيق</button>
+      </form>
+      <div class="summary-line">
+        <span>المجموع الفرعي</span>
+        <span id="cartSubtotal">0 ج.م</span>
+      </div>
+      <div class="summary-line discount" id="discountRow" style="display:none;">
+        <span>خصم الكود (<span id="discountCodeLabel"></span>)</span>
+        <span id="cartDiscount">-0 ج.م</span>
+      </div>
+      <div class="summary-line">
+        <span>الشحن</span>
+        <span id="cartShipping">0 ج.م</span>
+      </div>
+      <div class="summary-line total">
+        <span>الإجمالي</span>
+        <span id="cartTotal">0 ج.م</span>
+      </div>
+      <div class="drawer-footer-actions">
+        <button class="btn btn-primary btn-block" id="openCheckoutBtn">إتمام الطلب</button>
+        <button class="btn btn-whatsapp btn-block" id="whatsappOrderBtn">طلب مباشر عبر واتساب</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- درج المفضلة -->
+  <aside class="drawer" id="wishlistDrawer" aria-label="قائمة المفضلة" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>المفضلة (<span id="wishlistHeaderCount">0</span>)</h3>
+      <button class="icon-btn" id="wishlistCloseBtn" aria-label="إغلاق المفضلة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="wishlistItems"></div>
+  </aside>
+
+  <!-- نافذة عرض سريع للمنتج -->
+  <div class="modal" id="quickViewModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="qvTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="qvCloseBtn" aria-label="إغلاق تفاصيل المنتج">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="quickview-grid" id="qvContent"></div>
+    </div>
+  </div>
+
+  <!-- نافذة إتمام الطلب -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="checkoutTitle">
+    <div class="modal-dialog narrow">
+      <div class="checkout-head">
+        <h3 id="checkoutTitle">تأكيد بيانات التوصيل</h3>
+        <button class="modal-close inline-close" id="checkoutCloseBtn" aria-label="إغلاق نافذة الطلب">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <form class="contact-form" id="checkoutForm">
+        <div class="form-group">
+          <label for="orderName">الاسم الثلاثي</label>
+          <input type="text" id="orderName" maxlength="80" required placeholder="مثال: أحمد علي حسن" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="orderPhone">رقم الموبايل</label>
+            <input type="tel" id="orderPhone" maxlength="20" required placeholder="01X XXXX XXXX" dir="ltr" style="text-align:right;" />
+          </div>
+          <div class="form-group">
+            <label for="orderCity">المحافظة</label>
+            <select id="orderCity">
+              <option value="كفر الشيخ - الحامول">كفر الشيخ — الحامول</option>
+              <option value="كفر الشيخ - بيلا">كفر الشيخ — بيلا</option>
+              <option value="كفر الشيخ - مركز آخر">كفر الشيخ — مركز آخر</option>
+              <option value="القاهرة">القاهرة</option>
+              <option value="الجيزة">الجيزة</option>
+              <option value="الإسكندرية">الإسكندرية</option>
+              <option value="المنصورة">المنصورة</option>
+              <option value="طنطا">طنطا</option>
+              <option value="أخرى">محافظة أخرى</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="orderAddress">العنوان بالتفصيل</label>
+          <textarea id="orderAddress" maxlength="300" required style="min-height:80px;" placeholder="اسم الشارع، رقم العمارة، الدور، الشقة، علامة مميزة..."></textarea>
+        </div>
+        <div class="summary-line total" style="margin-bottom:0.4rem;">
+          <span>المطلوب عند الاستلام</span>
+          <span id="checkoutTotalLabel">0 ج.م</span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">تأكيد الطلب (الدفع عند الاستلام)</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- إشعار منبثق -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>
+    <span id="toastText"></span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
